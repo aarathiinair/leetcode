@@ -14,6 +14,8 @@ class Solution:
             else:
                 seen[num]=i
 
+s=Solution()
+print(s.twoSum([2,7,11,15],9))
 
 
 
