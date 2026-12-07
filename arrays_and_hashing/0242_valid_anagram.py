@@ -7,7 +7,3 @@ class Solution:
             return False
 
         return Counter(s)==Counter(t)
-
-
-s=Solution()
-print(s.isAnagram("anagram","nagaram")) 
