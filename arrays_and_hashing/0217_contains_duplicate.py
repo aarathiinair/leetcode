@@ -3,14 +3,12 @@ class Solution:
 
         seen=set()
 
-        for i in nums:
-            if i in seen:
+        for num in nums:
+
+            if num in seen:
                 return True
-            else:
-                seen.add(i)
-        
-        return False
+            seen.add(num)
 
-        
+        return False   
 
-
+s
