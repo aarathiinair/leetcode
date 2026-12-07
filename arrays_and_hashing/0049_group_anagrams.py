@@ -2,23 +2,24 @@
 class Solution:
     def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
 
+       group_anagrams={}
+
+       for str in strs:
+
+            count=[0]*26
+
+            for ch in str:
+                index=ord(ch)-ord('a')
+                count[index]+=1
+
+            key=tuple(count)
+            if key not in group_anagrams:
+                group_anagrams[key]=[]
+            
+            group_anagrams[key].append(str)
         
-      seen={}
-
-      for word in strs:
-
-        unique_id_list=[0]*26
-        for char in word:
-            char=ord(char)-ord('a')
-            unique_id_list[char]+=1
-
-        key = tuple(unique_id_list)
-        if key not in seen:
-            seen[key]=[]
         
-        seen[key].append(word)
+       return list(group_anagrams.values())
 
         
-      return list(seen.values())
-
-
+     
